@@ -570,15 +570,7 @@ BEGIN
       end
 
       def compatibility
-        @compatibility ||= begin
-          if HairTrigger::VERSION <= "0.1.3"
-            0 # initial releases
-          else
-            1 # postgres RETURN bugfix
-          # TODO: add more as we implement things that change the generated
-          # triggers (e.g. chained call merging)
-          end
-        end
+        @compatibility ||= 1
       end
     end
   end
